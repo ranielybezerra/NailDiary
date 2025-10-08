@@ -1,0 +1,106 @@
+:root {
+  --primary: #ff6b8b;
+  --secondary: #ffd166;
+  --dark: #2d3047;
+  --light: #f8f9fa;
+  --gray: #6c757d;
+}
+
+body {
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+.header {
+  background: linear-gradient(135deg, var(--primary), #ff8fa3);
+  color: white;
+  padding: 20px;
+  text-align: center;
+  position: relative;
+}
+
+.back-btn {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: white;
+  font-size: 1.5rem;
+  text-decoration: none;
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+.progress-bar {
+  height: 6px;
+  background-color: rgba(255, 255, 255, 0.3);
+  margin-top: 15px;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.progress {
+  height: 100%;
+  width: 75%;
+  background-color: white;
+}
+
+.step-title {
+  text-align: center;
+  padding: 20px 15px 10px;
+  font-size: 1.2rem;
+  color: var(--dark);
+}
+
+.form-container {
+  padding: 15px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: var(--dark);
+}
+
+.form-input {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+.btn-continue {
+display: block;
+margin: auto;
+text-align: center;
+background-color: var(--primary);
+font-family: 'Times New Roman', Times, serif;
+font-size: 16px;
+color: white;
+border: none;
+padding: 12px;
+border-radius: 8px;
+width: 50%;
+font-weight: 600;
+cursor: pointer;
+transition: background 0.3s;
+}
+.btn-continue:hover{
+  transform: scale(1.2);
+  background-color: slateblue;
+  font-size: 18px;
+}

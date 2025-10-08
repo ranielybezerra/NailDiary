@@ -1,0 +1,136 @@
+:root {
+  --primary: #ff6b8b;
+  --secondary: #ffd166;
+  --dark: #2d3047;
+  --light: #f8f9fa;
+  --gray: #6c757d;
+}
+
+body {
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+.header {
+  background: linear-gradient(135deg, var(--primary), #ff8fa3);
+  color: white;
+  padding: 20px;
+  text-align: center;
+  position: relative;
+}
+
+.back-btn {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: white;
+  font-size: 1.5rem;
+  text-decoration: none;
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+.progress-bar {
+  height: 6px;
+  background-color: rgba(255,255,255,0.3);
+  margin-top: 15px;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.progress {
+  height: 100%;
+  width: 100%;
+  background-color: white;
+}
+
+.step-title {
+  text-align: center;
+  padding: 20px 15px 10px;
+  font-size: 1.2rem;
+  color: var(--dark);
+}
+
+.confirmation-card {
+  background: white;
+  margin: 15px;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.confirmation-icon {
+  text-align: center;
+  font-size: 3rem;
+  color: #4caf50;
+  margin-bottom: 15px;
+}
+
+.confirmation-title {
+  text-align: center;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: var(--dark);
+}
+
+.detail-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.detail-label {
+  color: var(--gray);
+}
+
+.detail-value {
+  font-weight: 600;
+}
+
+.protocol {
+  text-align: center;
+  margin: 20px 0;
+  padding: 15px;
+  background-color: #f5f5f5;
+  border-radius: 8px;
+}
+
+.protocol-code {
+  font-size: 1.5rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: var(--primary);
+}
+
+.btn-confirm {
+display: block;
+margin: auto;
+text-align: center;
+background-color: var(--primary);
+font-family: 'Times New Roman', Times, serif;
+font-size: 16px;
+color: white;
+border: none;
+padding: 12px;
+border-radius: 8px;
+width: 50%;
+font-weight: 600;
+cursor: pointer;
+transition: background 0.3s;
+}
+.btn-confirm:hover{
+  transform: scale(1.2);
+  background-color: slateblue;
+  font-size: 18px;
+}
+@media (max-width: 480px) {
+  .protocol-code {
+    font-size:1rem
+  }
+}
+
