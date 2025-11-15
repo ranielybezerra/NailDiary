@@ -1,0 +1,309 @@
+@import './variables.css';
+
+.verificar-page {
+  min-height: 100vh;
+  background: linear-gradient(to bottom, var(--gray-50), var(--white));
+  padding-bottom: 100px;
+}
+
+.header {
+  background: var(--primary-gradient);
+  color: var(--white);
+  padding: var(--spacing-xl) var(--spacing-lg);
+  text-align: center;
+  position: relative;
+  box-shadow: var(--shadow-lg);
+}
+
+.back-btn {
+  position: absolute;
+  left: var(--spacing-lg);
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--white);
+  font-size: 1.5rem;
+  text-decoration: none;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-full);
+  transition: all var(--transition-fast);
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+}
+
+.back-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateY(-50%) scale(1.1);
+}
+
+.logo {
+  font-size: var(--font-size-2xl);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.page-title {
+  text-align: center;
+  padding: var(--spacing-xl) var(--spacing-lg) var(--spacing-sm);
+  font-size: var(--font-size-2xl);
+  font-weight: 700;
+  color: var(--dark);
+}
+
+/* Formulário de Verificação */
+.verificacao-form {
+  background: var(--white);
+  margin: var(--spacing-lg);
+  border-radius: var(--radius-xl);
+  padding: var(--spacing-2xl) var(--spacing-lg);
+  box-shadow: var(--shadow-lg);
+  text-align: center;
+  border: 1px solid var(--gray-200);
+}
+
+.form-icon {
+  font-size: 4rem;
+  margin-bottom: var(--spacing-lg);
+  animation: bounceIn var(--transition-base);
+}
+
+.form-title {
+  font-size: var(--font-size-xl);
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: var(--spacing-sm);
+}
+
+.form-subtitle {
+  font-size: var(--font-size-base);
+  color: var(--gray-600);
+  margin-bottom: var(--spacing-xl);
+  line-height: 1.6;
+}
+
+.error-message {
+  background: var(--error-bg);
+  color: var(--error);
+  padding: var(--spacing-md);
+  border-radius: var(--radius-lg);
+  margin-bottom: var(--spacing-lg);
+  font-size: var(--font-size-sm);
+  border: 1px solid var(--error-light);
+}
+
+/* Input PIN */
+.pin-input-container {
+  margin: var(--spacing-xl) 0;
+}
+
+.pin-input {
+  width: 100%;
+  max-width: 250px;
+  padding: var(--spacing-lg);
+  font-size: var(--font-size-3xl);
+  text-align: center;
+  letter-spacing: 12px;
+  border: 3px solid var(--gray-300);
+  border-radius: var(--radius-xl);
+  font-family: 'Courier New', monospace;
+  font-weight: 700;
+  transition: all var(--transition-base);
+  background: var(--gray-50);
+}
+
+.pin-input:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.1);
+  background: var(--white);
+  transform: scale(1.02);
+}
+
+.help-text {
+  margin-top: var(--spacing-lg);
+  font-size: var(--font-size-sm);
+  color: var(--gray-600);
+  line-height: 1.6;
+}
+
+/* Loading */
+.loading-container {
+  text-align: center;
+  padding: var(--spacing-3xl) var(--spacing-lg);
+}
+
+.loading-text {
+  color: var(--gray-600);
+  font-size: var(--font-size-base);
+  margin-top: var(--spacing-md);
+}
+
+/* Card de Erro */
+.error-card {
+  background: var(--white);
+  margin: var(--spacing-lg);
+  border-radius: var(--radius-xl);
+  padding: var(--spacing-2xl) var(--spacing-lg);
+  box-shadow: var(--shadow-lg);
+  text-align: center;
+  border: 1px solid var(--gray-200);
+}
+
+.error-icon {
+  font-size: 4rem;
+  margin-bottom: var(--spacing-md);
+}
+
+.error-title {
+  font-size: var(--font-size-xl);
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: var(--spacing-md);
+}
+
+/* Card de Agendamento */
+.agendamento-card {
+  background: var(--white);
+  margin: var(--spacing-lg);
+  border-radius: var(--radius-xl);
+  padding: var(--spacing-xl);
+  box-shadow: var(--shadow-lg);
+  border: 1px solid var(--gray-200);
+  animation: slideUp var(--transition-base);
+}
+
+.card-icon {
+  text-align: center;
+  font-size: 4rem;
+  margin-bottom: var(--spacing-md);
+  animation: bounceIn var(--transition-base);
+}
+
+.card-title {
+  text-align: center;
+  font-size: var(--font-size-xl);
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: var(--spacing-xl);
+}
+
+.agendamento-info {
+  margin-bottom: var(--spacing-xl);
+}
+
+.info-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: var(--spacing-md) 0;
+  border-bottom: 1px solid var(--gray-200);
+  transition: background var(--transition-fast);
+}
+
+.info-item:hover {
+  background: var(--gray-50);
+  margin: 0 calc(-1 * var(--spacing-xl));
+  padding-left: var(--spacing-xl);
+  padding-right: var(--spacing-xl);
+  border-radius: var(--radius);
+}
+
+.info-item:last-child {
+  border-bottom: none;
+}
+
+.info-label {
+  color: var(--gray-600);
+  font-size: var(--font-size-sm);
+  flex-shrink: 0;
+  margin-right: var(--spacing-lg);
+  font-weight: 600;
+}
+
+.info-value {
+  font-weight: 600;
+  text-align: right;
+  color: var(--dark);
+  flex: 1;
+  font-size: var(--font-size-base);
+}
+
+.info-value.highlight {
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-size: var(--font-size-xl);
+  font-weight: 700;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: var(--spacing-sm) var(--spacing-md);
+  border-radius: var(--radius-full);
+  color: var(--white);
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  box-shadow: var(--shadow-sm);
+}
+
+.card-actions {
+  margin-top: var(--spacing-xl);
+  text-align: center;
+}
+
+/* Responsivo */
+@media (max-width: 479px) {
+  .verificacao-form,
+  .agendamento-card,
+  .error-card {
+    margin: var(--spacing-md);
+    padding: var(--spacing-md);
+  }
+  
+  .form-icon,
+  .card-icon,
+  .error-icon {
+    width: 48px !important;
+    height: 48px !important;
+  }
+  
+  .pin-input {
+    font-size: var(--font-size-2xl);
+    padding: var(--spacing-md);
+  }
+  
+  .page-title {
+    font-size: var(--font-size-lg);
+    padding: var(--spacing-md) var(--spacing-sm);
+  }
+}
+
+@media (min-width: 480px) and (max-width: 767px) {
+  .verificacao-form,
+  .agendamento-card,
+  .error-card {
+    margin: var(--spacing-lg);
+  }
+}
+
+@media (min-width: 1024px) {
+  .verificar-page {
+    padding-bottom: var(--spacing-xl);
+  }
+  
+  .verificacao-form,
+  .agendamento-card,
+  .error-card {
+    max-width: 600px;
+    margin: var(--spacing-xl) auto;
+  }
+  
+  .pin-input {
+    max-width: 300px;
+  }
+}

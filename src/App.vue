@@ -2,6 +2,7 @@
 import { useRoute } from 'vue-router'
 import DefaultLayout from '@/layouts/DefaultLayout.vue'
 import AuthLayout from '@/layouts/AuthLayout.vue'
+import ToastContainer from '@/components/ToastContainer.vue'
 
 import '@/styles/variables.css'
 import '@/styles/base.css'
@@ -20,6 +21,9 @@ const route = useRoute();
   <DefaultLayout v-else>
     <router-view />
   </DefaultLayout>
+  
+  <!-- Toast Container Global -->
+  <ToastContainer />
 </template>
 
 

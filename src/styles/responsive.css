@@ -1,0 +1,195 @@
+@import './variables.css';
+
+/* Breakpoints para responsividade */
+/* Mobile: 320px - 479px (pequenos smartphones) */
+/* Mobile Large: 480px - 767px (smartphones grandes) */
+/* Tablet: 768px - 1023px */
+/* Desktop: 1024px+ */
+
+/* Ajustes globais para mobile */
+@media (max-width: 479px) {
+  html {
+    font-size: 14px;
+  }
+  
+  .mobile-container {
+    padding: 0;
+  }
+  
+  /* Headers menores em telas pequenas */
+  .header {
+    padding: var(--spacing-md) var(--spacing-sm) !important;
+  }
+  
+  .logo {
+    font-size: var(--font-size-xl) !important;
+  }
+  
+  /* Títulos menores */
+  .step-title,
+  .page-title {
+    font-size: var(--font-size-lg) !important;
+    padding: var(--spacing-md) var(--spacing-sm) !important;
+  }
+  
+  /* Cards com menos padding */
+  .card,
+  .calendar-card,
+  .form-card {
+    padding: var(--spacing-md) !important;
+  }
+  
+  /* Botões menores mas ainda clicáveis */
+  .btn-primary,
+  .btn-secondary,
+  .btn-agendar {
+    padding: var(--spacing-sm) var(--spacing-md) !important;
+    font-size: var(--font-size-sm) !important;
+    min-height: 44px; /* Tamanho mínimo para touch */
+  }
+  
+  /* Inputs maiores para touch */
+  .form-input,
+  input,
+  textarea {
+    min-height: 44px;
+    font-size: var(--font-size-base);
+    padding: var(--spacing-md) !important;
+  }
+  
+  /* Grids em coluna única */
+  .services-grid,
+  .time-grid {
+    grid-template-columns: 1fr !important;
+  }
+  
+  /* Calendário ajustado */
+  .calendar-day {
+    min-height: 36px !important;
+    font-size: var(--font-size-sm) !important;
+  }
+  
+  .time-slot,
+  .time-btn {
+    min-height: 44px;
+    padding: var(--spacing-sm) !important;
+  }
+}
+
+/* Smartphones grandes */
+@media (min-width: 480px) and (max-width: 767px) {
+  html {
+    font-size: 15px;
+  }
+  
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .time-grid {
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+  }
+}
+
+/* Tablet */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .mobile-container {
+    max-width: 768px;
+    margin: 0 auto;
+  }
+  
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .time-grid {
+    grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+  }
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+  .mobile-container {
+    max-width: 1024px;
+    margin: 0 auto;
+  }
+  
+  /* Botões não precisam ser full width no desktop */
+  .btn-primary,
+  .btn-secondary {
+    width: auto;
+    min-width: 200px;
+  }
+  
+  /* Containers centralizados */
+  .form-container,
+  .calendar-container,
+  .time-container {
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  
+  /* Padding extra no desktop */
+  .page-content,
+  .services-container {
+    padding: var(--spacing-xl);
+  }
+}
+
+/* Ajustes para telas muito pequenas (menos de 360px) */
+@media (max-width: 359px) {
+  html {
+    font-size: 13px;
+  }
+  
+  .header {
+    padding: var(--spacing-sm) !important;
+  }
+  
+  .logo {
+    font-size: var(--font-size-lg) !important;
+  }
+  
+  .step-title {
+    font-size: var(--font-size-base) !important;
+  }
+  
+  .calendar-day {
+    min-height: 32px !important;
+    font-size: var(--font-size-xs) !important;
+  }
+}
+
+/* Ajustes para orientação landscape em mobile */
+@media (max-height: 500px) and (orientation: landscape) {
+  .header {
+    padding: var(--spacing-sm) var(--spacing-md) !important;
+  }
+  
+  .step-title {
+    padding: var(--spacing-sm) var(--spacing-md) !important;
+    font-size: var(--font-size-base) !important;
+  }
+  
+  .calendar-card {
+    padding: var(--spacing-sm) !important;
+  }
+  
+  .calendar-day {
+    min-height: 32px !important;
+  }
+}
+
+/* Safe area para dispositivos com notch */
+@supports (padding: max(0px)) {
+  .button-container,
+  .button-section {
+    padding-bottom: max(var(--spacing-lg), env(safe-area-inset-bottom));
+  }
+  
+  .header {
+    padding-top: max(var(--spacing-xl), env(safe-area-inset-top));
+  }
+}
+
+
